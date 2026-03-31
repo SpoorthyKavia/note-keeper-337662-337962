@@ -1,1 +1,3 @@
-# note-keeper-337662-337962
+# Project Repository
+
+This is the initial README file for the project.
